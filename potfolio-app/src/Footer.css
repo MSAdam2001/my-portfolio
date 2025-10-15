@@ -1,0 +1,37 @@
+.footer {
+  text-align: center;
+  padding: 40px;
+  font-size: 0.9rem;
+  color: white;
+  border-radius: 50px;
+  
+}
+
+.footer a {
+  color:black;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bolder;
+  
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+.m5{
+    color: yellow;
+    font-weight: bold;
+}
+.m6{
+ padding: 12px 25px;
+ background:black;
+border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  color: yellow;
+}
+.m6:hover{
+      background: white;
+
+}

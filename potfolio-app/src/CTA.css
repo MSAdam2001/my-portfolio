@@ -1,0 +1,24 @@
+.cta-section {
+  text-align: center;
+  margin: 80px auto;
+  padding: 60px 20px;
+  background: #fef9e7;
+  border-radius: 16px;
+}
+
+.cta-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  padding: 12px 25px;
+  background: #f1c40f;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.cta-btn:hover {
+  background: #d4ac0d;
+}
